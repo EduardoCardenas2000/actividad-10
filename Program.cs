@@ -1,12 +1,22 @@
-﻿//Cree un diccionario que almacene usuario y contraseña.
-//Imprima la contraseña de un usuario específico.
+﻿//Cree un diccionario de estudiantes. Agregue 3 registros
+//y luego elimine uno usando Remove.
 
-Dictionary<string, int> usuarios  = new Dictionary<string, int>();
+Dictionary<int, string> estudiantes = new Dictionary<int, string>();
 
-usuarios.Add("Carlos", 1234);
-usuarios.Add("Josue", 12345);
-usuarios.Add("Armando", 123456);
+estudiantes.Add(1, "Juan");
+estudiantes.Add(2, "Jose");
+estudiantes.Add(3, "Andres");
 
-string nombre = "Carlos";
-int contraseña = usuarios[nombre];
-Console.WriteLine("La contraseña es: " + contraseña);
+Console.WriteLine("Lista principal");
+foreach (var e in estudiantes)
+{
+    Console.WriteLine("ID: " + e.Key + " | nombre: " + e.Value);
+}
+
+estudiantes.Remove(1);
+
+Console.WriteLine("Lista despues de eliminar estudiante 1: ");
+foreach (var e in estudiantes)
+{
+    Console.WriteLine("ID: " + e.Key + " | nombre: " + e.Value);
+}
