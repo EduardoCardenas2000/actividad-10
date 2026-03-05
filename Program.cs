@@ -1,9 +1,14 @@
-﻿//Cree un diccionario de tipo string, double donde almacene el nombre
-//de un estudiante y su nota. Muestre la nota de uno en específico.
+﻿//Cree un diccionario de tipo int, string y agregue 5 ciudades
+//con su respectivo código. Luego muestre una ciudad usando su clave.
 
-Dictionary<string, double> estudiante = new Dictionary<string, double>();
+Dictionary<int, string> ciudades = new Dictionary<int, string>();
 
-estudiante.Add("Juan Gonzales", 78.2);
-string nombre = "Juan Gonzales";
-double nota = estudiante[nombre];
-Console.WriteLine("estudiante: " + nombre + " nota: " + nota);
+ciudades.Add(1, "Guatemala");
+ciudades.Add(2, "Madrid");
+ciudades.Add(3, "New York");
+ciudades.Add(4, "Paris");
+ciudades.Add(5, "Londres");
+
+int primerClave = 1;
+string primerCiudad = ciudades[primerClave];
+Console.WriteLine("La primer ciudad es: " + primerCiudad);
