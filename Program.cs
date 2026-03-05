@@ -1,13 +1,12 @@
-﻿//Cree un diccionario de tipo int, string y agregue 5 ciudades con
-//su respectivo código. Luego muestre una ciudad usando su clave.
+﻿//Cree un diccionario que almacene usuario y contraseña.
+//Imprima la contraseña de un usuario específico.
 
-Dictionary<int, string> ciudades = new Dictionary<int, string>();
-ciudades.Add(1, "Guatemala");
-ciudades.Add(2, "Madrid");
-ciudades.Add(3, "New York");
-ciudades.Add(4, "Paris");
-ciudades.Add(5, "Londres");
+Dictionary<string, int> usuarios  = new Dictionary<string, int>();
 
-int primerClave = 1;
-string primerCiudad = ciudades[primerClave];
-Console.WriteLine("La primer ciudad es: "+primerCiudad);
+usuarios.Add("Carlos", 1234);
+usuarios.Add("Josue", 12345);
+usuarios.Add("Armando", 123456);
+
+string nombre = "Carlos";
+int contraseña = usuarios[nombre];
+Console.WriteLine("La contraseña es: " + contraseña);
